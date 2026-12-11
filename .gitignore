@@ -1,3 +1,16 @@
+
+# Dependencies
 node_modules/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Build files
 dist/
+coverage/
+
+# Code0 and Postman local configuration
+.code0/
+.postman/
